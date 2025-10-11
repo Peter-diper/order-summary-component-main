@@ -137,12 +137,13 @@ body {
   color: white;
 }
 
-a.cancel--order {
+.cancel--order.btn {
   font-size: clamp(var(--text-preset-3), 5vw, var(--text-preset-4));
   font-weight: 900;
   text-decoration: none;
   color: var(--color-Gray-600);
   cursor: pointer;
+  background-color: transparent;
 }
 
 @media screen and (min-width: 64rem) {
