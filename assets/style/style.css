@@ -1,0 +1,155 @@
+:root {
+  --color-Blue-100: hsl(225, 100%, 94%);
+  --color-Blue-700: hsl(245, 75%, 52%);
+  --color-Gray-500: hsla(224, 46%, 65%, 0.315);
+  --color-Gray-600: hsl(224, 23%, 55%);
+  --color-Blue-950: hsl(223, 47%, 23%);
+  --color-Purple-500: #766cf1;
+
+  --text-preset-1: 2.8rem;
+  --text-preset-1-lh: 1.35;
+
+  --text-preset-2: 2.2rem;
+  --text-preset-2-lh: 1.35;
+
+  --text-preset-3: 1.6rem;
+  --text-preset-3-lh: 1.65;
+
+  --text-preset-4: 1.5rem;
+  --text-preset-3-lh: 1.65;
+
+  --border: 13px;
+}
+
+.btn {
+  display: block;
+  border: none;
+}
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Red Hat Display";
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  font-size: 1rem;
+  height: 100vh;
+  background: url(../images/pattern-background-mobile.svg) no-repeat;
+  background-size: 100%;
+  background-position: top center;
+  background-color: #e0e8ff;
+}
+@media screen and (min-width: 48rem) {
+  body {
+    background: url(../images/pattern-background-desktop.svg) no-repeat;
+    background-size: 100%;
+
+    background-color: #e0e8ff;
+  }
+}
+.container {
+  width: 100%;
+  padding: 2rem;
+  max-width: 45rem;
+}
+.music-card {
+  display: grid;
+  justify-content: center;
+  background-color: rgb(247, 251, 253);
+  border-radius: var(--border);
+  overflow: hidden;
+}
+
+.music-card__container {
+  display: grid;
+  justify-items: center;
+  gap: 2rem;
+  padding: clamp(2.4rem, 4vw, 4.3rem) clamp(2.6rem, 4vw, 4.8rem);
+}
+.music-card__title {
+  font-size: clamp(2.2rem, 4vw, 2.8rem);
+  line-height: 1.35;
+  font-weight: 900;
+}
+
+.music-card__description {
+  font-size: clamp(1.5rem, 4vw, 1.6rem);
+  text-align: center;
+  color: var(--color-Gray-600);
+  padding: 0 1rem;
+}
+
+.plan-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 2.4rem;
+  gap: 2rem 1rem;
+  background-color: rgba(196, 219, 233, 0.144);
+  border-radius: 10px;
+  align-items: center;
+}
+.change-title a {
+  text-decoration: none;
+  color: var(--color-Blue-700);
+  font-size: var(--text-preset-3);
+  font-weight: bold;
+}
+
+.plan-container__plan-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.plan-container-detail {
+  gap: 0.5rem;
+}
+.plan-container-detail h2 {
+  font-weight: 900;
+  font-size: clamp(var(--text-preset-4), 2vw, var(--text-preset-3));
+  line-height: var(--text-preset-3-lh);
+  color: var(--color-Blue-950);
+}
+.plan-container-detail span {
+  font-size: clamp(var(--text-preset-4), 2vw, var(--text-preset-3));
+  color: var(--color-Gray-600);
+  font-weight: 400;
+}
+
+/* btn */
+.btn {
+  border: 0;
+  cursor: pointer;
+  font-size: 1.6rem;
+  line-height: 1.65;
+  letter-spacing: 0;
+  padding: 1rem 1.2rem;
+  display: block;
+  width: 100%;
+  font-weight: 700;
+  border-radius: 11px;
+}
+
+.btn--primery {
+  background-color: var(--color-Blue-700);
+  color: white;
+}
+
+a.cancel--order {
+  font-size: clamp(var(--text-preset-3), 5vw, var(--text-preset-4));
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--color-Gray-600);
+  cursor: pointer;
+}
+
+@media screen and (min-width: 64rem) {
+  .btn--primery:active {
+    background-color: var(--color-Purple-500);
+  }
+  .change-title a:active {
+    color: var(--color-Purple-500);
+  }
+}
